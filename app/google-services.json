@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506207354295",
+    "project_id": "detalka",
+    "storage_bucket": "detalka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506207354295:android:0359ce5def93b23a053c32",
+        "android_client_info": {
+          "package_name": "kz.detalka.market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEqHsfJGkk_wSGALfjvmVhHh4HFlAsQYc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Detalka" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#1B1F2A</item>
+        <item name="android:windowBackground">#FFFFFF</item>
+    </style>
+</resources>
